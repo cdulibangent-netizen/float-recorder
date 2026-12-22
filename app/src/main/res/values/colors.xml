@@ -1,0 +1,7 @@
+<resources>
+    <color name="bg_dark">#191E27</color>
+    <color name="accent">#FF6576</color>
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#A6AFBF</color>
+    <color name="ic_launcher_background">#191E27</color>
+</resources>
