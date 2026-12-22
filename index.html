@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy"
+        content="default-src 'none'; script-src 'self'; style-src 'self'">
+  <title>Float Recorder</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="recorder.js" defer></script>
+</head>
+<body>
+  <div class="pill">
+    <span class="grip" title="Kéo để di chuyển" aria-hidden="true">⠿</span>
+    <button id="toggle" type="button" aria-pressed="false">
+      <span class="dot" aria-hidden="true"></span>
+      <span id="label">Quay</span>
+    </button>
+    <button id="close" type="button" aria-label="Đóng ứng dụng">×</button>
+  </div>
+</body>
+</html>
