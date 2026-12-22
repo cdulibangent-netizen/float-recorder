@@ -1,0 +1,13 @@
+{
+  "name": "float-recorder",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Quay màn hình bằng nút nổi, tối ưu nhẹ và lưu trực tiếp ra đĩa",
+  "main": "main.cjs",
+  "scripts": {
+    "start": "electron ."
+  },
+  "devDependencies": {
+    "electron": "^32.0.0"
+  }
+}
